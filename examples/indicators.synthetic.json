@@ -1,0 +1,14 @@
+{
+  "note": "Invented example values. They are not live market readings or advice.",
+  "indicators": {
+    "valuation": 3,
+    "trend_extension": 2,
+    "volatility_regime": 1,
+    "relative_momentum": 3,
+    "capital_efficiency": 2,
+    "financing_links": 2,
+    "credit_exposure": 1,
+    "speculative_positioning": 2,
+    "analyst_dispersion": 2
+  }
+}

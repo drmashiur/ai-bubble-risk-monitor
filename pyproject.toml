@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-bubble-risk-monitor"
+version = "0.1.0"
+description = "Explainable, configurable market risk scoring with explicit data limits"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [{ name = "Mashiur Rahman" }]
+dependencies = ["PyYAML>=6.0"]
+
+[project.scripts]
+bubblewatch = "bubblewatch.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

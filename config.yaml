@@ -1,0 +1,15 @@
+weights:
+  valuation: 15
+  trend_extension: 10
+  volatility_regime: 10
+  relative_momentum: 15
+  capital_efficiency: 12
+  financing_links: 12
+  credit_exposure: 10
+  speculative_positioning: 8
+  analyst_dispersion: 8
+zones:
+  Normal: 30
+  Elevated: 55
+  Bubble warning: 75
+  Danger: 100
